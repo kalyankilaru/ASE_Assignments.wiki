@@ -1,3 +1,3 @@
 Welcome to the ASE_Assignments wiki!
 
-It contains all the lab assignments of Advanced Software Engineering
+This is the lab assignment #1 of Advanced Software Engineering
